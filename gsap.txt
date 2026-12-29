@@ -1,0 +1,1 @@
+GSAP 3.12.5 (c) GreenSock. Terms: https://gsap.com/standard-license
