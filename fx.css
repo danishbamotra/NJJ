@@ -1,8 +1,0 @@
-html{background:#050508}body{background:transparent;--a:#00F5FF}#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-h1{color:var(--a)!important;text-shadow:0 0 1px #000,4px 6px 0 #0008}
-header{backdrop-filter:blur(12px);background:#050508aa}
-details,form{background:#0b0b12d9;border:1px solid #ffffff1f;border-radius:22px;padding:18px 20px!important;margin:14px 0;backdrop-filter:blur(10px);box-shadow:0 24px 50px #000a;transition:transform .3s,border-color .3s}
-details:hover,form:focus-within{border-color:var(--a)}details:not([open]):hover{transform:perspective(700px) rotateX(5deg) translateY(-3px)}
-button{transition:transform .2s,box-shadow .2s}button:hover{transform:translateY(-2px);box-shadow:0 8px 22px #00f5ff33}
-main.in{animation:arrive .7s both}@keyframes arrive{from{opacity:0;transform:perspective(900px) translateZ(-160px) rotateX(8deg)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
