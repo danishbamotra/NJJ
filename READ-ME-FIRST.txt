@@ -1,4 +1,0 @@
-frontend/  the website. Upload the CONTENTS of this folder to GitHub.
-backend/applied/  the migration applied to NJJ-Platform. Do not run it again.
-backend/supabase/migrations/  earlier drafts. Do NOT run these on NJJ-Platform.
-backend/SETUP-ANDROID.md and README.md predate the live connection, so ignore their migration steps.
